@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leather Jewelry Boxes - AZIZI.STORE</title>
+  <link rel="icon" type="image/x-icon" href="https://static.photos/abstract/128x128/1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+  <style>
+    :root {
+      --black: #000000;
+      --dark-gray: #4a4a4a;
+      --light-gray: #9a9a9a;
+      --white: #ffffff;
+      --silver: #c0c0c0;
+      --accent: #c0c0c0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      color: var(--dark-gray);
+      background-color: var(--white);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+    }
+
+    .ooef {
+      background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    .ooef input, .ooef select, .ooef button {
+      font-family: 'Roboto', sans-serif !important;
+    }
+
+    .ooef button {
+      background-color: var(--black) !important;
+      color: var(--white) !important;
+      border-radius: 8px !important;
+      padding: 0.75rem 1.5rem !important;
+      font-weight: 600 !important;
+      transition: all 0.3s ease;
+    }
+
+    .ooef button:hover {
+      background-color: var(--dark-gray) !important;
+      transform: translateY(-2px);
+    }
+
+    .popup {
+      position: fixed;
+      top: 20px;
+      right: -350px;
+      z-index: 9999;
+      background: white;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding: 1rem;
+      width: 320px;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: 'Roboto', sans-serif;
+      transition: right 0.5s ease;
+    }
+
+    .popup .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--silver);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: var(--black);
+    }
+
+    .popup .name {
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .popup .city {
+      color: var(--light-gray);
+      font-size: 0.9rem;
+    }
+
+    .popup .time {
+      color: var(--silver);
+      font-size: 0.8rem;
+      margin-top: 0.25rem;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://swifthiveshop.com/wp-content/uploads/2025/03/1757a95d2ab767a035313ab668ac2878e0fcf7b4-800_4_11zon.png.webp') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 4rem);
+    }
+
+    .hero p {
+      font-size: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    .price-original {
+      text-decoration: line-through;
+      color: var(--light-gray);
+    }
+
+    .price-discount {
+      color: #e53e3e;
+      font-weight: 700;
+    }
+
+    .gallery img {
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .features i {
+      color: var(--black);
+    }
+
+    .testimonials .carousel-item {
+      min-width: 300px;
+    }
+
+    footer {
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    footer a {
+      color: var(--silver);
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: var(--white);
+    }
+
+    @media (max-width: 768px) {
+      .popup {
+        width: 280px;
+        right: -300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container mx-auto px-4">
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-4" data-aos="fade-up">Leather Jewelry Boxes</h1>
+      <p class="text-xl md:text-2xl mb-6" data-aos="fade-up" data-aos-delay="200">Tempat penyimpanan perhiasan elegan dan stylish</p>
+      <p class="text-lg mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="400">Perhiasan yang cantik pantas disimpan di tempat yang indah. Leather Jewelry Box bukan hanya organizer, tapi juga aksesori elegan yang mempercantik meja rias Anda.</p>
+      <div class="mb-8" data-aos="fade-up" data-aos-delay="600">
+        <span class="block text-2xl"><span class="price-original">Rp 389.748</span> <span class="price-discount">Rp 185.874</span></span>
+      </div>
+      <button class="bg-black text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-gray-800 transition" onclick="document.getElementById('order').scrollIntoView({behavior: 'smooth'});">Beli Sekarang</button>
+    </div>
+  </section>
+
+  <!-- Product Showcase -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Galeri Produk</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 gallery">
+        <img src="https://swifthiveshop.com/wp-content/uploads/2025/03/1757a95d2ab767a035313ab668ac2878e0fcf7b4-800_4_11zon.png" alt="Leather Jewelry Box 1" class="rounded-lg shadow-md" data-aos="fade-up">
+        <img src="https://swifthiveshop.com/wp-content/uploads/2025/03/c6c2dd1e3191ddf9074bd22d7c7809846d05f4b5-800_8_11zon.png" alt="Leather Jewelry Box 2" class="rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://swifthiveshop.com/wp-content/uploads/2025/03/a3eea1ca01f68625e87dc93324ddf63ae7bf5fa9-800_7_11zon.png" alt="Leather Jewelry Box 3" class="rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="400">
+        <img src="https://swifthiveshop.com/wp-content/uploads/2025/03/ce4a98c6157c2862df0327876713812b91ca98e8-800_9_11zon.png" alt="Leather Jewelry Box 4" class="rounded-lg shadow-md" data-aos="fade-up">
+        <img src="https://swifthiveshop.com/wp-content/uploads/2025/03/5cb86d575f0bce280362e5985a3ba618817c55a6-800_3_11zon.png" alt="Leather Jewelry Box 5" class="rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://admin.rarehotdeals.com/wp-content/uploads/2025/01/9a82690ee886c3af81cab30b6b48d99cd5acdbe1.png" alt="Leather Jewelry Box 6" class="rounded-lg shadow-md" data-aos="fade-up" data-aos-delay="400">
+      </div>
+      <div class="mt-12 text-center">
+        <h3 class="text-2xl font-bold mb-4">Video Demo</h3>
+        <img src="https://admin.rarehotdeals.com/wp-content/uploads/2025/01/e7f06594f684967ffc12122026e75ae852263598.gif" alt="Video Demo" class="mx-auto rounded-lg shadow-lg" data-aos="fade-up">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Fitur Unggulan</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 features">
+        <div class="text-center p-6 bg-white rounded-lg shadow" data-aos="fade-up">
+          <i data-feather="layers" class="w-12 h-12 mx-auto mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Banyak Kompartemen</h3>
+          <p>Slot & kompartemen untuk cincin, kalung, anting, hingga gelang</p>
+        </div>
+        <div class="text-center p-6 bg-white rounded-lg shadow" data-aos="fade-up" data-aos-delay="200">
+          <i data-feather="shield" class="w-12 h-12 mx-auto mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Lapisan Lembut</h3>
+          <p>Lapisan dalam lembut, melindungi dari goresan</p>
+        </div>
+        <div class="text-center p-6 bg-white rounded-lg shadow" data-aos="fade-up" data-aos-delay="400">
+          <i data-feather="package" class="w-12 h-12 mx-auto mb-4"></i>
+          <h3 class="text-xl font-bold mb-2">Desain Kokoh & Stylish</h3>
+          <p>Cocok untuk rumah maupun travel</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-8">Form Pemesanan</h2>
+      <div class="ooef">
+        <form class="orderonline-embed-form" data-username="nava" data-product-slug="new-leather-jewelry-boxes" data-product-id="68bc86a6f0338df5b30eda76" id="oo-embed-form-new-leather-jewelry-boxes-2065" data-origin="orderonline">
+          <div class="ooef-loader">
+            <div aria-live="polite" role="status">
+              <div>Loading...</div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Popup -->
+  <div id="social-proof-popup" class="popup">
+    <div id="popup-avatar" class="avatar">V</div>
+    <div>
+      <div class="name">Vina</div>
+      <div class="city">Jakarta</div>
+      <div class="time">5 menit yang lalu</div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script>
+    AOS.init();
+    feather.replace();
+
+    // Carousel Animation
+    const carousel = document.querySelector('.carousel');
+    let scrollInterval = setInterval(() => {
+      carousel.scrollBy({ left: 320, behavior: 'smooth' });
+    }, 3000);
+
+    // Social Proof Popup
+    const popup = document.getElementById('social-proof-popup');
+    const names = ['Vina', 'Dina', 'Kartika', 'Lestari', 'Putri', 'Maya Sari', 'Rani', 'Permata', 'Lestari F'];
+    const cities = ['Jakarta', 'Surabaya', 'Bandung', 'Medan', 'Bekasi', 'Tangerang', 'Depok', 'Semarang'];
+
+    function getRandomInt(max) {
+      return Math.floor(Math.random() * max);
+    }
+
+    function showPopup() {
+      const name = names[getRandomInt(names.length)];
+      const city = cities[getRandomInt(cities.length)];
+      const minutesAgo = getRandomInt(15) + 1;
+
+      document.getElementById('popup-avatar').textContent = name.charAt(0);
+      document.querySelector('.popup .name').textContent = name;
+      document.querySelector('.popup .city').textContent = city;
+      document.querySelector('.popup .time').textContent = `${minutesAgo} menit yang lalu`;
+
+      popup.style.right = '20px';
+      setTimeout(() => {
+        popup.style.right = '-350px';
+      }, 5000);
+    }
+
+    setInterval(showPopup, 8000);
+    showPopup(); // Initial show
+
+    // Pause on hover
+    popup.addEventListener('mouseenter', () => {
+      clearTimeout(popup.timeout);
+    });
+
+    popup.addEventListener('mouseleave', () => {
+      popup.timeout = setTimeout(() => {
+        popup.style.right = '-350px';
+      }, 5000);
+    });
+
+    // OrderOnline Embed Code
+    if (typeof xLogError != 'function') {
+      var xLogError = function (error) {
+        var req = new XMLHttpRequest();
+        var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+        var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+        req.open('POST', 'https://api.orderonline.id/log', true);
+        req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+        req.send(params);
+      };
+    }
+    try {
+      if (typeof xEmbedScript != 'function') {
+        var xEmbedScript = function () {
+          !function(w, d, e, v, id, t, s) {
+            if (d.getElementById(id)) return;
+            t = d.createElement(e);
+            t.async = !0;
+            t.src = v;
+            t.id = id;
+            s = d.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s);
+          }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+        };
+      }
+      if (typeof xEmbedInit != 'function') {
+        var xEmbedInit = function (w, n) {
+          if (w.ooe) return;
+          n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+          if (!w._ooe) w._ooe = n;
+          n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+        };
+      }
+      xEmbedInit(window);
+      ooe('setup', 'redirect', 'https://nava.orderonline.id');
+      ooe('init', '5f119cd08dcbdb2737678706', '68bc86a6f0338df5b30eda76', '68bc86a6f0338df5b30eda77', 'oo-embed-form-new-leather-jewelry-boxes-2065', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":true});
+      if (!window.jQuery) {
+        !function(w, d, e, v, id, t, s) {
+          if (d.getElementById(id)) return;
+          t = d.createElement(e);
+          t.async = !0;
+          t.src = v;
+          t.id = id;
+          t.addEventListener('load', xEmbedScript);
+          s = d.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t, s);
+        }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+      } else {
+        xEmbedScript();
+      }
+    } catch (e) {
+      xLogError(e);
+      throw e;
+    }
+  </script>
+</body>
+</html>
